@@ -2,6 +2,20 @@
 
 Все заметные изменения публичных сборок WowClient64 фиксируются в этом файле.
 
+## [v0.9.1-17eef677] - 2026-12-19
+
+### RU
+- Кнопка проверки обновлений перенесена в левую колонку над Manage Account в стиле WotLK (больше не перекрывает надпись ESRB).
+- Исправлено просвечивание поля Password сквозь окно обновления (поднят слой FULLSCREEN_DIALOG, добавлено затемнение и сброс фокуса).
+- Добавлена полноценная прокрутка changelog (ScrollFrame, колесо мыши, полоса прокрутки с кнопками и бегунком, лимит увеличен до 8192 символов).
+- Окно увеличено до 500 x 380, добавлен крестик закрытия справа сверху и выровнены нижние кнопки.
+
+### EN
+- Moved the Check Updates button into the left column above Manage Account using WotLK button styling (no longer overlaps the ESRB notice).
+- Fixed Password editbox bleed-through by raising the modal to FULLSCREEN_DIALOG with dimmed backdrop and clearing input focus on open.
+- Added full changelog scrolling (ScrollFrame, mouse wheel, scrollbar with buttons and draggable thumb, 8192-char limit).
+- Enlarged the modal to 500 x 380 with a top-right close button and evenly aligned bottom buttons.
+
 ## [v0.9.1]
 
 ### Добавлено / Added
