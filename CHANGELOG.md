@@ -1,11 +1,11 @@
 # Changelog
 
-## [v0.9.1-4b221b61] - 2026-12-19
+## [v0.9.1-10e9cd4a] - 2026-12-19
 
 ### RU
-- Автообновление: исправлено сохранение фокуса окна при перезапуске клиента после обновления (раньше клиент мог временно запускаться без фокуса и упираться в лимит `maxFPSBk`).
-- Общие исправления стабильности и совместимости.
+- Откат изменения совместимости из `v0.9.1-4b221b61` к поведению `v0.9.1-fd0cb299`.
+- Сохранено исправление фокуса окна при перезапуске после автообновления.
 
 ### EN
-- Client updater: fixed foreground focus preservation when relaunching after an update (previously the client could briefly start unfocused and hit the `maxFPSBk` cap).
-- General stability and compatibility fixes.
+- Reverted the compatibility change from `v0.9.1-4b221b61` back to `v0.9.1-fd0cb299` behavior.
+- Kept the foreground focus fix on self-update relaunch.
