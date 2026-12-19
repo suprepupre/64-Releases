@@ -2,6 +2,18 @@
 
 Все заметные изменения публичных сборок WowClient64 фиксируются в этом файле.
 
+## [v0.9.1-2bae9735] - 2026-12-19
+
+### RU
+- С экрана входа по умолчанию убраны устаревшие элементы 2010 года: кнопки Manage Account и Community Site, галочка Show Launcher и копирайт 2004-2010 (управляется CVar `cleanLoginUi 1 / 0`).
+- Кнопка Check Updates перенесена в левый нижний угол над блоком ESRB/PEGI.
+- Скрытые элементы остаются скрытыми после возврата с выбора персонажа.
+
+### EN
+- Legacy 2010 retail elements on the login screen are now hidden by default: Manage Account, Community Site, Show Launcher checkbox, and the 2004-2010 copyright text (controlled by CVar `cleanLoginUi 1 / 0`).
+- Repositioned Check Updates cleanly in the lower-left area above the ESRB/PEGI box.
+- Hidden elements remain hidden after returning from Character Select.
+
 ## [v0.9.1-5798b532] - 2026-12-19
 
 ### RU
