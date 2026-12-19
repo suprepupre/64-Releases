@@ -2,6 +2,18 @@
 
 Все заметные изменения публичных сборок WowClient64 фиксируются в этом файле.
 
+## [v0.9.1-b5d2594c] - 2026-12-19
+
+### RU
+- Исправлена ошибка автообновления `Failed to open update archive` при расположении игры в папках с кириллицей или квадратными скобками (`u8path` для чтения и распаковки ZIP, Unicode-безопасный логгер и `apply_update.ps1` через `[IO.Directory]::CreateDirectory` / `[IO.File]::Copy` / `[System.Diagnostics.Process]::Start`).
+- Добавлены повторные попытки открытия архива при кратковременной блокировке антивирусом.
+- Исправлена фоновая ошибка `GlueButtons.lua:11` на кастомных HD-патчах интерфейса (заданы имена кнопкам окна обновления).
+
+### EN
+- Fixed the `Failed to open update archive` auto-updater error when the game is located in a Cyrillic/Unicode or bracketed folder path (UTF-8 `u8path` extraction, Unicode-safe logger, and `apply_update.ps1` using `[IO.Directory]::CreateDirectory`, `[IO.File]::Copy`, and `[System.Diagnostics.Process]::Start`).
+- Added retries when opening the downloaded archive in case an antivirus briefly locks the file.
+- Fixed a background `GlueButtons.lua:11` error seen with custom HD GlueXML patches by naming the updater modal buttons.
+
 ## [v0.9.1-36dd147a] - 2026-12-19
 
 ### RU
