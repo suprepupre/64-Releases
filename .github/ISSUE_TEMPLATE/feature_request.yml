@@ -1,0 +1,17 @@
+name: Feature Request / Предложение
+description: Suggest a new option, API, or QoL improvement / Предложить новую функцию или улучшение
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description / Описание идеи
+      placeholder: Describe what you would like to add and why it helps players.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / Примеры или ссылки
+      placeholder: Add screenshots, addon names, or links to reference docs if relevant.

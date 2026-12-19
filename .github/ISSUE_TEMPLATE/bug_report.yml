@@ -1,0 +1,59 @@
+name: Bug Report / Сообщение об ошибке
+description: Crash, visual artifact, addon error, or broken game behavior / Краш, визуальный баг, ошибка аддона
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Client version and revision / Версия и хэш клиента
+      description: From login screen or first lines of wow_client_*.log (version=... source=...)
+      placeholder: "v0.9.1 (c935b9dc)"
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer / Рендерер
+      options:
+        - Native Vulkan (-vulkan)
+        - Direct3D 11 (-d3d11)
+        - Direct3D 9 (-d3d)
+        - Direct3D 9Ex
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: GPU / CPU / OS
+      placeholder: "RTX 4060 / Ryzen 5 5600 / Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Server / Сервер
+      placeholder: "WoW Circle / Warmane / Local"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Шаги воспроизведения
+      placeholder: |
+        1. Location / локация:
+        2. What happened / что произошло:
+        3. Expected behavior / ожидаемое поведение:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots / Crash dump
+      description: Attach dated Logs\wow_client_*.log, WowClient_crash.log, and Errors\*.dmp (if crashed).
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist / Чеклист
+      options:
+        - label: Extracted full archive next to Data\ and original 32-bit Wow.exe
+          required: true
+        - label: Logs saved before restarting the client (if crash/exit)

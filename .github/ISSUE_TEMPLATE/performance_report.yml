@@ -1,0 +1,49 @@
+name: Performance Report / Отчет о производительности
+description: Low FPS, stutters, or frame drops / Низкий FPS, статтеры, просадки кадров
+title: "[Perf] "
+labels: ["performance"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Client version and revision / Версия и хэш клиента
+      placeholder: "v0.9.1 (c935b9dc)"
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer / Рендерер
+      options:
+        - Native Vulkan (-vulkan)
+        - Direct3D 11 (-d3d11)
+        - Direct3D 9 (-d3d)
+        - Direct3D 9Ex
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: GPU / CPU / RAM / Resolution
+      placeholder: "RX 6900 XT / Ryzen 7 5800X / 32GB / 2560x1440"
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: Scene and timestamps / Локация и тайминги просадок
+      description: Note when the measurement started and the exact time of noticeable drops.
+      placeholder: |
+        Location / encounter:
+        Average FPS:
+        Drop timestamps:
+        Addons / HD patches:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Dated wow_client_*.log
+      description: Attach Logs\wow_client_*.log recorded during the crowded scene or boss fight.
+    validations:
+      required: true
