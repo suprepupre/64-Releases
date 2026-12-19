@@ -1,15 +1,11 @@
 # Changelog
 
-## [v0.9.1-00f56ec0] - 2026-12-19
+## [v0.9.1-eb47f33e] - 2026-12-19
 
 ### RU
-- Улучшена кнопка списка аккаунтов `QuickLogin` на экране входа: размер увеличен до `30x30` (адаптивно под высоту поля логина), выровнена по вертикальному центру и прижата вплотную к полю ввода без зазора.
-- Добавлено смещение области клика (`SetHitRectInsets(4, 4, 4, 4)`), чтобы нажатие на правый край поля логина не открывало список аккаунтов.
-- Выпадающая панель `QuickLogin` выровнена вплотную под кнопкой.
-- Добавлен режим `/console quickLoginUi 2` (или `SET quickLoginUi "2"` в `WTF\Config.wtf`): скрывает список аккаунтов сторонних патчей (`AccountListDropDown`, например из `patch-c`) и включает встроенный `QuickLogin` с галочкой входа в 1 клик, не трогая фоны и экраны загрузки патча. По умолчанию (`1`) встроенный список по-прежнему уступает патчу, а `0` полностью его выключает.
+- D3D11: исправлено полное отсутствие теней. Клиент больше не объявляет аппаратный `D24X8` PCF на D3D11 (где транслятор шейдеров не генерирует `SampleCmp` и теряет координату глубины), и автоматически переводит тени на штатный путь `R32F` с 8-точечным PCF в шейдерах (как на Native Vulkan).
+- Тени (`extShadowQuality=5` / Ultra, все рендереры, включая D3D9Ex): исправлено рваное обновление дальних каскадов (раньше Band 0 обновлялся раз в 12 кадров, Band 1 раз в 60 кадров / ~1 Гц при 60 FPS, а при фазовом сдвиге до 119 кадров, Band 2 вообще не обновлялся до перемещения на 16 ярдов). Теперь Band 0 (40 ярдов) обновляется каждый кадр, Band 1 (160 ярдов) каждые 4 кадра без фазовой задержки, а Band 2 (640 ярдов) и все каскады сразу сбрасываются при повороте камеры, смене солнца или пересоздании текстур.
 
 ### EN
-- Improved the `QuickLogin` account dropdown button on the login screen: resized to `30x30` (scaled to match the login edit box height), vertically centered, and placed flush against the input box without a gap.
-- Added `SetHitRectInsets(4, 4, 4, 4)` so clicking the right edge of the login box does not accidentally open the dropdown.
-- Aligned the `QuickLogin` popup panel directly underneath the button.
-- Added `/console quickLoginUi 2` (or `SET quickLoginUi "2"` in `WTF\Config.wtf`) to hide custom patch account dropdowns (`AccountListDropDown`, e.g. from `patch-c`) and use the built-in `QuickLogin` with 1-click login while keeping the patch's backgrounds and loading screens intact. Mode `1` (default) still yields to custom patches, and `0` disables it completely.
+- D3D11: fixed completely missing shadows. The D3D11 backend no longer advertises `D24X8` hardware PCF (since the shader translator emits plain `Sample()` without `SampleCmp`, dropping depth), so shadows automatically use the `R32F` color-target path with 8-tap shader PCF (matching Native Vulkan).
+- Shadows (`extShadowQuality=5` / Ultra, all backends including D3D9Ex): fixed sluggish cascade updates (Band 0 previously refreshed every 12 frames, Band 1 every 60 frames / ~1 Hz at 60 FPS or up to 119 frames with phase gating, and Band 2 never refreshed until moving 16 yd). Band 0 (40 yd) now updates every frame, Band 1 (160 yd) every 4 frames without phase stalls, and Band 2 (640 yd) plus all cascades immediately invalidate on camera rotation, sun change, or texture recreation.
