@@ -2,6 +2,16 @@
 
 Все заметные изменения публичных сборок WowClient64 фиксируются в этом файле.
 
+## [v0.9.1-36dd147a] - 2026-12-19
+
+### RU
+- Адрес репозитория обновлений по умолчанию (`updateRepo`) обновлен на `suprepupre/64-Releases` (без переадресации со старого имени).
+- Включает очистку экрана входа (`cleanLoginUi 1 / 0`) из `v0.9.1-2bae9735`.
+
+### EN
+- Updated the default `updateRepo` CVar to `suprepupre/64-Releases` (no redirect from the old repository name).
+- Includes the clean login screen changes (`cleanLoginUi 1 / 0`) from `v0.9.1-2bae9735`.
+
 ## [v0.9.1-2bae9735] - 2026-12-19
 
 ### RU
