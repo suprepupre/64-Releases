@@ -53,3 +53,34 @@ Before restarting after a crash or bug, attach:
 - `WowClient_crash.log` (if present)
 - latest `Errors\*.dmp` (if present)
 - build version and revision from the login screen or log header (`version=... source=...`)
+
+---
+
+## Другие проекты для WoW 3.3.5a / Also for WoW 3.3.5a
+
+| Project | What it does |
+|---|---|
+| [wow_optimize](https://github.com/suprepupre/wow-optimize) | Engine-level optimization DLL - allocator, Lua VM, timers, file I/O, frame-time benchmark |
+| [LuaBoost](https://github.com/suprepupre/LuaBoost) | Addon-side GC control, loading-screen helpers, shared APIs for addon authors |
+| [WA_SafeGuard](https://github.com/suprepupre/WA_SafeGuard) | Backs up WeakAuras so a forced disconnect cannot wipe your auras |
+| [DefileAlert](https://github.com/suprepupre/DefileAlert) | Instant Defile target callout for the Lich King encounter |
+| [TrinketCDs](https://github.com/suprepupre/TrinketCDs) | Fork of TrinketCDs with drag and drop positioning, profiles, proc glow, and font settings |
+
+---
+
+## Поддержка проекта / Support
+
+Если проект оказался полезен и вы хотите поддержать разработку:
+If you find this project useful and want to support development:
+
+- **Boosty:** https://boosty.to/suprematistwow/donate
+
+| Currency / Валюта | Network / Сеть | Address / Адрес |
+|---|---|---|
+| **BTC** | Bitcoin | `bc1qxjf9xlsmewpxmqv5dpusrx8s4552cpqztzvu97` |
+| **USDT** | TRC20 (Tron) | `TE9QmGm32cRG5uTbLEgKQUD7qJGUqhgVyi` |
+| **USDT** | Arbitrum One | `0xc044323E1945E7962E73ADc1eC982dde2D6A1D36` |
+| **ETH** | ERC20 (Ethereum) | `0xc044323E1945E7962E73ADc1eC982dde2D6A1D36` |
+| **BNB** | BEP20 (BNB Smart Chain) | `0xc044323E1945E7962E73ADc1eC982dde2D6A1D36` |
+
+> Проверяйте выбранную сеть перед отправкой перевода. / Double-check the selected network before sending.
