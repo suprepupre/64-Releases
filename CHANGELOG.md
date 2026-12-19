@@ -1,13 +1,13 @@
 # Changelog
 
-## [v0.9.1-e17cf356] - 2026-12-19
+## [v0.9.1-c6dd5abe] - 2026-12-19
 
 ### RU
-- Исправлено пропадание звуков обратного отсчета DBM (`5to1.mp3`, `3to1.mp3` и других коротких MP3 с крупным ID3v2-заголовком): возвращен флаг `FMOD_MPEGSEARCH` для кэшируемых MP3.
-- Для `.ogg` убран жесткий фильтр кодека (возвращено автоопределение как в оригинальном 3.3.5a), чтобы работали переименованные пользовательские голосовые паки.
-- Исправлена гонка блокировок при очистке кэша звуков и добавлена запись ошибок загрузки звука с тегом `[SOUND]` в `wow_client_*.log`.
+- Добавлен встроенный апскейл штатных UI-иконок `64x64 -> 128x128` на лету (EASU с учетом направления краев + аккуратный RCAS с защитой альфа-краев): работает по умолчанию у всех, весит `0 МБ` и ничего не докачивает.
+- Обрабатываются только текстуры `Interface\Icons\*` размером ровно `64x64` (в фоновых потоках загрузки с генерацией 8 уровней мипмапов); уже готовые пользовательские HD-иконки (`128x128` и выше) автоматически пропускаются без изменений.
+- Управление: `/console hdIcons 1` (по умолчанию) или `/console hdIcons 0` (действует на вновь загружаемые иконки или после перезапуска).
 
 ### EN
-- Fixed silent DBM countdown sounds (`5to1.mp3`, `3to1.mp3`, and other short MP3 clips with large ID3v2 headers) by restoring `FMOD_MPEGSEARCH` for cached MP3 loads.
-- Removed the strict OGG codec filter to restore stock 3.3.5a auto-detection for misnamed custom voice packs.
-- Fixed a wave-cache eviction lock race and added `[SOUND]` load failure diagnostics to `wow_client_*.log`.
+- Added built-in real-time `64x64 -> 128x128` upscaling for stock UI icons (edge-directed EASU + conservative RCAS with alpha-edge guard): enabled by default, `0 MB` extra download.
+- Applies only to `64x64` textures under `Interface\Icons\*` (runs on background worker threads with full 8-level mipmap generation); custom HD icon packs (`128x128` and larger) are skipped automatically.
+- Toggle via `/console hdIcons 1` (default) or `/console hdIcons 0` (applies to newly loaded icons or after restart).
