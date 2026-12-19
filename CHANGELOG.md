@@ -2,6 +2,20 @@
 
 Все заметные изменения публичных сборок WowClient64 фиксируются в этом файле.
 
+## [v0.9.1-5798b532] - 2026-12-19
+
+### RU
+- Исправлен запуск скрипта самообновления (убран конфликтующий флаг DETACHED_PROCESS при вызове PowerShell), добавлено подробное логирование ошибок и очистка BOM в аргументах перезапуска.
+- Включает все улучшения интерфейса автообновления из v0.9.1-17eef677: кнопка над Manage Account, слой FULLSCREEN_DIALOG без просвечивания Password, полноценная прокрутка changelog.
+
+Важно: если у вас установлена сборка v0.9.1-477af2bf, обновитесь один раз вручную (распакуйте архив поверх папки игры). Начиная с v0.9.1-5798b532 автообновление и перезапуск работают автоматически.
+
+### EN
+- Fixed self-updater helper launch (removed conflicting DETACHED_PROCESS flag when spawning PowerShell), added top-level error logging, and removed BOM from relaunch args.
+- Includes all updater UI improvements from v0.9.1-17eef677: Check Updates button above Manage Account, FULLSCREEN_DIALOG layering without Password bleed-through, and scrollable changelog.
+
+Note: if you are on v0.9.1-477af2bf, extract this archive manually once. Starting from v0.9.1-5798b532, automatic apply and relaunch work out of the box.
+
 ## [v0.9.1-17eef677] - 2026-12-19
 
 ### RU
