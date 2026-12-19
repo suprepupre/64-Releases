@@ -1,11 +1,3 @@
-# WowClient64 Releases
-
-Официальный публичный репозиторий релизов, истории изменений и баг-репортов для 64-битного клиента WoW 3.3.5a (build 12340).
-
-Official public repository for compiled releases, changelog, and issue tracking for the 64-bit WoW 3.3.5a (build 12340) client.
-
----
-
 ## Установка (RU)
 
 1. Откройте раздел **Releases** и скачайте последний архив `WowClient64-v*-Update.zip`.
