@@ -1,11 +1,10 @@
 # Changelog
 
-## [v0.9.1-83676d3f] - 2026-12-20
+## [v0.9.1-0642d098] - 2026-12-20
 
-RU
-- Обновление клиента: время публикации релизов в списке версий и заголовке Changelog теперь переводится из UTC в локальный часовой пояс ОС.
-- Экран входа: скрыты устаревшие кнопки Cinematics, Credits и Terms of Use (можно вернуть через /console cleanLoginUi 0); кнопка Options перенесена над Quit, а подпись названия сервера перепривязана к AccountLoginUI, чтобы оставаться видимой.
-
-EN
-- Client Updater: release timestamps in the version list and Changelog header are now converted from UTC to the local OS timezone.
-- Login screen: hid legacy Cinematics, Credits, and Terms of Use buttons (reversible via /console cleanLoginUi 0), moved Options directly above Quit, and reparented AccountLoginRealmName to AccountLoginUI so the realm name stays visible.
+- Login screen: moved realm name button above Options so it no longer sits right below Quit.
+- Chat: fixed stack buffer overflow crash on large addon messages (CHAT_MSG_ADDON).
+- Talents / Addons: added GetPrimaryTalentTree() Lua API (fixes Warrior DispelBorder / XPerl error).
+- Vulkan: fixed startup background FPS cap locking the active window at maxFPSBk until Alt-Tab.
+- Combat log / Raids: prevented CombatLogClearEntries() from dropping pending deferred combat log events and fixed IsInRaid() for cross-realm PvE raids (fixes missed fights in Skada).
+- Fonts: changed default MSDFMode from 1 to 2 so custom TTF fonts render with vector MSDF instead of pixelated bitmap scaling.
