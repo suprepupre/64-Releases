@@ -1,3 +1,5 @@
+**Discord (обновления, обсуждение и баг-репорты / updates, discussion & bug reports):** https://discord.gg/sH5c56p4Qm
+
 ## Установка (RU)
 
 1. Откройте раздел **Releases** и скачайте последний архив `WowClient64-v*-Update.zip`.
@@ -18,7 +20,7 @@
 
 ### Как сообщить об ошибке
 
-Создайте задачу в разделе **Issues** и выберите подходящий шаблон (`Bug Report`, `Performance Report` или `Feature Request`).
+Напишите в Discord ([WowClient64 Dev](https://discord.gg/sH5c56p4Qm), форум `#bug-reports`), воспользуйтесь кнопкой **Сообщить о баге** (`/bugreport`) прямо в клиенте или создайте задачу в разделе **Issues** (`Bug Report`, `Performance Report`, `Feature Request`).
 При падении или баге **до перезапуска клиента** приложите:
 - `Logs\wow_client_*.log` (последний датированный файл)
 - `WowClient_crash.log` (если появился)
@@ -47,7 +49,7 @@
 
 ### Reporting issues
 
-Open an issue under **Issues** using the `Bug Report`, `Performance Report`, or `Feature Request` template.
+Post in Discord ([WowClient64 Dev](https://discord.gg/sH5c56p4Qm), `#bug-reports` forum), use the in-client **Report Bug** button (`/bugreport`), or open an issue under **Issues** (`Bug Report`, `Performance Report`, `Feature Request`).
 Before restarting after a crash or bug, attach:
 - latest dated `Logs\wow_client_*.log`
 - `WowClient_crash.log` (if present)
