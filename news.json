@@ -1,0 +1,9 @@
+{
+    "id":  "alt-test-arena-spectator-2026-12-23",
+    "enabled":  true,
+    "style":  "alert",
+    "title_ru":  "ВНИМАНИЕ - ТЕСТ ТОЛЬКО НА АЛЬТАХ!",
+    "body_ru":  "Последнюю версию тестируйте ТОЛЬКО НА АЛЬТАХ / тестовых аккаунтах! Пожалуйста, протестируйте арену, режим наблюдателя (Arena Spectator) и обычную игру, и отправьте логи через Report Bug в ESC-меню (или /bugreport). Спасибо!",
+    "title_en":  "WARNING - TEST ON ALTS ONLY!",
+    "body_en":  "Please test the latest build ON ALTS / TEST ACCOUNTS ONLY! Play Arena, test Arena Spectator mode, and send your logs via Report Bug in the ESC menu (or /bugreport). Thanks!"
+}
