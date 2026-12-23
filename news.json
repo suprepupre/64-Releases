@@ -1,9 +1,9 @@
 {
-  "id": "updates-bugreports-info-2026-12-23",
-  "enabled": true,
-  "style": "info",
-  "title_ru": "Обновления и баг-репорты",
-  "body_ru": "Обновляйтесь через \"Проверить обновления\" или /checkupdate. Если нашли баг, отправьте отчет через Report Bug (или /bugreport). Если сеть не пропускает отправку, используйте \"Сохранить ZIP\" и приложите архив в Discord (#bug-reports).",
-  "title_en": "Updates & Bug Reports",
-  "body_en": "Update via \"Check Updates\" or /checkupdate. If you hit a bug, send a report via Report Bug (or /bugreport). If network upload fails, use \"Save ZIP\" and attach the archive in Discord (#bug-reports)."
+    "id":  "perf-logs-diag-2026-12-23",
+    "enabled":  true,
+    "style":  "info",
+    "title_ru":  "Нужны логи для оптимизации FPS",
+    "body_ru":  "Помогите ускорить клиент! Включите профилирование командой /console frameProfile 1 (в свежем обновлении также работает /diag), поиграйте 5-10 мин в Даларане, городе или рейде и отправьте отчет через Report Bug (или /bugreport). По этим логам мы увидим, что оптимизировать дальше.",
+    "title_en":  "Performance Logs Needed",
+    "body_en":  "Help us optimize FPS! Enable profiling with /console frameProfile 1 (or /diag in the latest update), play 5-10 min in Dalaran, a city, or a raid, and submit a report via Report Bug (or /bugreport). These logs show us what to optimize next."
 }
