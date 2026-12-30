@@ -1,9 +1,9 @@
 {
-    "id":  "perf-logs-diag-2026-12-23",
+    "id":  "meme-update-100-opt-2026-12-30",
     "enabled":  true,
-    "style":  "info",
-    "title_ru":  "Нужны логи для оптимизации FPS",
-    "body_ru":  "Помогите ускорить клиент! Включите профилирование командой /console frameProfile 1 (в свежем обновлении также работает /diag), поиграйте 5-10 мин в Даларане, городе или рейде и отправьте отчет через Report Bug (или /bugreport). По этим логам мы увидим, что оптимизировать дальше.",
-    "title_en":  "Performance Logs Needed",
-    "body_en":  "Help us optimize FPS! Enable profiling with /console frameProfile 1 (or /diag in the latest update), play 5-10 min in Dalaran, a city, or a raid, and submit a report via Report Bug (or /bugreport). These logs show us what to optimize next."
+    "style":  "alert",
+    "title_ru":  "MEME UPDATE v0.9.3-e158e081 - 100 новых оптимизаций",
+    "body_ru":  "ВНИМАНИЕ: Сборка может быть нестабильной - пожалуйста, сначала тестируйте НА АЛЬТАХ и отправляйте логи через Report Bug (или /bugreport) при любых багах! Также исправлены тени на D3D11 и обводка полупрозрачных моделей и конусов боссов.",
+    "title_en":  "MEME UPDATE v0.9.3-e158e081 - 100 New Optimizations",
+    "body_en":  "WARNING: This build may be unstable - please test ON ALTS first and send logs via Report Bug (or /bugreport) if anything breaks! Also includes fixes for D3D11 shadows and translucent/boss-cone outlines."
 }
