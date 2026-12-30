@@ -1,9 +1,9 @@
 {
-    "id":  "meme-update-100-opt-2026-12-30",
+    "id":  "all-opt-on-v093-2026-12-30",
     "enabled":  true,
     "style":  "alert",
-    "title_ru":  "MEME UPDATE v0.9.3-e158e081 - 100 новых оптимизаций",
-    "body_ru":  "ВНИМАНИЕ: Сборка может быть нестабильной - пожалуйста, сначала тестируйте НА АЛЬТАХ и отправляйте логи через Report Bug (или /bugreport) при любых багах! Также исправлены тени на D3D11 и обводка полупрозрачных моделей и конусов боссов.",
-    "title_en":  "MEME UPDATE v0.9.3-e158e081 - 100 New Optimizations",
-    "body_en":  "WARNING: This build may be unstable - please test ON ALTS first and send logs via Report Bug (or /bugreport) if anything breaks! Also includes fixes for D3D11 shadows and translucent/boss-cone outlines."
+    "title_ru":  "v0.9.3-ebbdd0f4 - ВСЕ оптимизации включены по умолчанию",
+    "body_ru":  "ВНИМАНИЕ: Все готовые современные оптимизации (M2, WMO, Hi-Z, D3D11) теперь включены по умолчанию для максимума FPS! Тестируйте НА АЛЬТАХ и отправляйте логи через Report Bug (/bugreport) при любых багах.",
+    "title_en":  "v0.9.3-ebbdd0f4 - ALL Optimizations ON by Default",
+    "body_en":  "WARNING: All ready modern optimizations (M2, WMO, Hi-Z, D3D11) are now ON by default for maximum FPS! Please test ON ALTS and send logs via Report Bug (/bugreport) if anything glitches."
 }
