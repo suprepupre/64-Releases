@@ -1,9 +1,9 @@
 {
-    "id":  "all-opt-on-v093-2026-12-30",
+    "id":  "opt100-fixes-v093-2026-12-31",
     "enabled":  true,
     "style":  "alert",
-    "title_ru":  "v0.9.3-ebbdd0f4 - ВСЕ оптимизации включены по умолчанию",
-    "body_ru":  "ВНИМАНИЕ: Все готовые современные оптимизации (M2, WMO, Hi-Z, D3D11) теперь включены по умолчанию для максимума FPS! Тестируйте НА АЛЬТАХ и отправляйте логи через Report Bug (/bugreport) при любых багах.",
-    "title_en":  "v0.9.3-ebbdd0f4 - ALL Optimizations ON by Default",
-    "body_en":  "WARNING: All ready modern optimizations (M2, WMO, Hi-Z, D3D11) are now ON by default for maximum FPS! Please test ON ALTS and send logs via Report Bug (/bugreport) if anything glitches."
+    "title_ru":  "v0.9.3-e16c04a0 - 100 оптимизаций + фиксы аукциона и обводки",
+    "body_ru":  "Вышло крупное обновление (100 волн оптимизации, фикс дисконнекта на getAll аукционе, фикс освещения ОЛО и обводки ШП). Если антивирус/Defender ругается на неподписанный WardenWorker32.exe - добавьте папку игры в исключения. Тестируйте на альтах и кидайте /bugreport!",
+    "title_en":  "v0.9.3-e16c04a0 - 100 Optimizations + AH \u0026 Visual Fixes",
+    "body_en":  "Major update released (100 optimization waves, Auction House getAll disconnect fix, Wintergrasp lighting \u0026 Shadowform outline fixes). If antivirus/Defender flags unsigned WardenWorker32.exe, add the game folder to exclusions. Test on alts and send /bugreport!"
 }
