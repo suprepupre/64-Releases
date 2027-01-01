@@ -1,9 +1,9 @@
 {
-    "id":  "opt100-fixes-v093-2026-12-31",
-    "enabled":  true,
-    "style":  "alert",
-    "title_ru":  "v0.9.3-e16c04a0 - 100 оптимизаций + фиксы аукциона и обводки",
-    "body_ru":  "Вышло крупное обновление (100 волн оптимизации, фикс дисконнекта на getAll аукционе, фикс освещения ОЛО и обводки ШП). Если антивирус/Defender ругается на неподписанный WardenWorker32.exe - добавьте папку игры в исключения. Тестируйте на альтах и кидайте /bugreport!",
-    "title_en":  "v0.9.3-e16c04a0 - 100 Optimizations + AH \u0026 Visual Fixes",
-    "body_en":  "Major update released (100 optimization waves, Auction House getAll disconnect fix, Wintergrasp lighting \u0026 Shadowform outline fixes). If antivirus/Defender flags unsigned WardenWorker32.exe, add the game folder to exclusions. Test on alts and send /bugreport!"
+  "id": "feedback-diag-donate-2027-01-02",
+  "enabled": true,
+  "style": "info",
+  "title_ru": "Обратная связь, /diag и поддержка проекта",
+  "body_ru": "Идеи пишите в Discord #suggestions, баги - в #bug-reports или через /bugreport (указывайте сервер и прикладывайте скриншот!).\nДля дальнейших оптимизаций FPS включайте /diag on в рейдах и городах и присылайте логи.\nПоддержать проект можно в #support-donate. Спасибо!",
+  "title_en": "Feedback, /diag & Project Support",
+  "body_en": "Post ideas in Discord #suggestions and bugs in #bug-reports or via /bugreport (include your server and a screenshot!).\nTo help with further FPS optimizations, run /diag on in raids and cities and share the logs.\nYou can support the project in #support-donate. Thank you!"
 }
